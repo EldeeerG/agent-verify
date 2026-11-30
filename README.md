@@ -103,5 +103,5 @@ text for item J was fixed afterwards and has not been re-evaluated.
 
 ## Status
 
-Dalam pengerjaan (in progress). Stage 1 (the global skill) is done and eval round 5 passed. Next is Stage 2, a pilot
+In progress. Stage 1 (the global skill) is done and eval round 5 passed. Next is Stage 2, a pilot
 on a real project (foobar-gatefold); its tasks are not written yet.
