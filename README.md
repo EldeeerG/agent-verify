@@ -101,6 +101,26 @@ In round 5 both models found all three bugs in headless Chrome through `cdp.mjs`
 evidence, named each cause with file and line, and built the feature map and project verification skill. The skill
 text for item J was fixed afterwards and has not been re-evaluated.
 
+## Runs on
+
+- Advan, Windows. `tools/install.ps1` links the skill; `tools/siapkan-eval.ps1` prepares eval runs.
+- Node 22 for `skill/reference/cdp.mjs` (no npm packages); Chrome or Edge at the standard paths, or the `CHROME`
+  environment variable; the Claude Code CLI for eval runs.
+
+## Data and backup
+
+- `data/` (gitignored, about 6 MB of eval and practice output) is rebuilt by eval runs, so it has no backup.
+- `cdp.mjs` keeps its Chrome profile and log in the OS temp folder.
+
+## Known limitations
+
+- The stage 2 pilot on a real project is not done.
+- The latest eval changes (item J) have not been re-evaluated.
+
+## Sources and licenses
+
+No code copied. Own license: MIT (see License).
+
 ## Status
 
 In progress. Stage 1 (the global skill) is done and eval round 5 passed. Next is Stage 2, a pilot
