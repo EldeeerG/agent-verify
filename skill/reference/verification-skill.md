@@ -88,6 +88,29 @@ Siapkan untuk HTML statis) ditulis satu baris "tidak ada", supaya agen tahu itu 
   `<perintah> < input.txt > out.txt 2> err.txt; echo $? > exit.txt`.
 - Amati: bandingkan dengan output yang diharapkan (`diff`), cari pesan error, cek file yang ditulis.
 
+## Ukur tampilan
+
+Setelah perubahan UI di layar yang punya satu konten utama (cover, gambar, grafik, teks bacaan, tombol utama), ukur
+screenshotnya dengan `guard ui` dari agent-guardrails. Lewati layar tanpa fokus tunggal, seperti daftar dan pengaturan.
+Kalau agent-guardrails tidak ada di mesin ini, sebutkan di laporan bahwa ukuran ini dilewati.
+
+1. Ambil screenshot: `node tools/cdp.mjs shot <bukti>/layar.png`.
+2. Ambil kotak fokus dari selector konten utama di feature map, dalam piksel screenshot (sudah dikali
+   `devicePixelRatio`; elemennya harus utuh di dalam layar):
+
+   ```
+   node tools/cdp.mjs eval "(() => { const r = document.querySelector('<selector>').getBoundingClientRect(); return [r.x, r.y, r.width, r.height].map(n => Math.round(n * devicePixelRatio)).join() })()"
+   ```
+
+3. Jalankan, dengan `<x,y,w,h>` dari langkah 2 tanpa tanda kutip:
+
+   ```
+   uv run --project ~/Coding-Ceria/Project/Project/agent-guardrails guard ui <bukti>/layar.png --fokus <x,y,w,h>
+   ```
+
+Sertakan keluarannya di laporan. `FAIL` adalah temuan tampilan: perbaiki kalau berasal dari perubahanmu, selain itu
+laporkan saja.
+
 ## Aturan laporan
 
 - Klaim "sudah jalan" menyertakan path bukti, dan bukti itu memang memperlihatkan perilakunya (nilai DOM, potongan

@@ -69,7 +69,9 @@ menahan penulisan, laporkan apa yang mau ditulis dan berhenti di situ.
    Kalau PID tidak bisa ditemukan, laporkan dan biarkan prosesnya jalan.
 
 Untuk membuktikan perubahan sendiri, langkahnya sama: capai fitur yang diubah, lakukan aksinya, simpan bukti, dan
-sebutkan bukti itu saat menyatakan selesai.
+sebutkan bukti itu saat menyatakan selesai. Kalau yang berubah tampilan layar yang punya satu konten utama, ukur juga
+dengan `guard ui` (bagian "Ukur tampilan" di `reference/verification-skill.md`); layar tanpa fokus tunggal, seperti
+daftar dan pengaturan, dilewati.
 
 ## Merawat
 
