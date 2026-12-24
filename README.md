@@ -109,7 +109,8 @@ text for item J was fixed afterwards and has not been re-evaluated.
 
 ## Data and backup
 
-- `data/` (gitignored, about 6 MB of eval and practice output) is rebuilt by eval runs, so it has no backup.
+- `data/` (gitignored, about 6 MB of eval and practice output) is rebuilt by eval runs, so it has no backup. On the
+  author's laptops, Syncthing copies it.
 - `cdp.mjs` keeps its Chrome profile and log in the OS temp folder.
 
 ## Known limitations
