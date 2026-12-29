@@ -124,8 +124,8 @@ No code copied. Own license: MIT (see License).
 
 ## Status
 
-In progress. Stage 1 (the global skill) is done and eval round 5 passed. Next is Stage 2, a pilot
-on a real project (foobar-gatefold); its tasks are not written yet.
+In progress, paused. Stage 1 (the global skill) is done and eval round 5 passed. Next is Stage 2, a pilot on a real
+project (Playhill).
 
 ## License
 
